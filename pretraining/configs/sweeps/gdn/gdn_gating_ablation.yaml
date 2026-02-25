@@ -1,0 +1,25 @@
+sweep_id: "gdn_gating_ablation"
+
+sweep:
+  # Ablation 1 & 2: No decay (α=1), vary beta
+  # - model:
+  #     gdn:
+  #       disable_decay: [true]
+  #       disable_beta: [false]
+  #       use_constant_beta: [true, false]  # β constant vs β_t token-dependent
+  #       use_constant_delta: [false]
+  #
+  # # Ablation 3 & 4: No beta (β=1), vary decay
+  # - model:
+  #     gdn:
+  #       disable_beta: [true]
+  #       disable_decay: [false]
+  #       use_constant_delta: [true, false]  # α constant vs α_t token-dependent
+  #       use_constant_beta: [false]
+
+  - model: # alpha 1 and beta 1
+      gdn:
+        disable_beta: [true]
+        disable_decay: [true]
+        use_constant_delta: [false] 
+        use_constant_beta: [false]

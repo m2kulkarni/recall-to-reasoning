@@ -1,0 +1,6 @@
+sweep_id: "gdp_eigval_sweep"
+
+sweep:
+  - model:
+      gdp:
+        allow_neg_eigval: [false]

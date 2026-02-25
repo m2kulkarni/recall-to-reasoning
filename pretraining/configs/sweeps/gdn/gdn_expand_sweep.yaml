@@ -1,0 +1,11 @@
+sweep_id: "gdn_expand_sweep"
+
+sweep:
+  - model:
+      gdn:
+        expand_v: [1.0, 2.0]
+        expand_k: [1.0, 2.0]
+  
+  - model:
+      gdn:
+        use_gate: [true, false]

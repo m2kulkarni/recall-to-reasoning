@@ -1,0 +1,11 @@
+sweep_id: "data_split"
+
+sweep:
+  - data:
+      paths: [${path.glob:/n/netscratch/pehlevan_lab/Lab/${oc.env:USER}/cache/as_mmqa_omi2/*/*.ds}]
+  
+  - data:
+      paths: [${path.glob:/n/netscratch/pehlevan_lab/Lab/${oc.env:USER}/cache/as_mmqax2_omi2/*/*.ds}]
+  
+  - data:
+      paths: [${path.glob:/n/netscratch/pehlevan_lab/Lab/${oc.env:USER}/cache/as_mmqa_omi2x2/*/*.ds}]

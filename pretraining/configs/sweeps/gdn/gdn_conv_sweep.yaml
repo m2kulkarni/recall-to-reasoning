@@ -1,0 +1,11 @@
+sweep_id: "gdn_conv_sweep"
+
+sweep:
+#   - model:
+#       gdn:
+#         use_short_conv: [true]
+#         conv_size: [4, 8]
+
+  - model:
+      gdn:
+        use_short_conv: [false]

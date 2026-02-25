@@ -1,0 +1,4 @@
+sweep_id: "gdn_nhead_sweep"
+
+model:
+  n_heads: [6, 24]

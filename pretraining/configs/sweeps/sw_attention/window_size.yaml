@@ -1,0 +1,5 @@
+sweep_id: "window_size"
+
+model:
+    sliding_window:
+        window_size: [256, 512, 2048]
